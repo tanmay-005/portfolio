@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowUpRight, Download, X, Maximize2 } from 'lucide-react'
+import { ArrowUpRight, Check, Copy, Download, Mail, X, Maximize2 } from 'lucide-react'
 import {
   about,
   certificates,
@@ -439,9 +439,36 @@ export function Resume() {
 }
 
 /* ---------- CONTACT ---------- */
+const GMAIL_COMPOSE = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}`
+
+function useCopyEmail() {
+  const [copied, setCopied] = useState(false)
+  const timer = useRef<number | undefined>(undefined)
+  useEffect(() => () => window.clearTimeout(timer.current), [])
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(profile.email)
+    } catch {
+      // fallback for browsers without clipboard API access
+      const ta = document.createElement('textarea')
+      ta.value = profile.email
+      ta.style.position = 'fixed'
+      ta.style.opacity = '0'
+      document.body.appendChild(ta)
+      ta.select()
+      document.execCommand('copy')
+      ta.remove()
+    }
+    setCopied(true)
+    window.clearTimeout(timer.current)
+    timer.current = window.setTimeout(() => setCopied(false), 2200)
+  }
+  return { copied, copy }
+}
+
 export function Contact() {
+  const { copied, copy } = useCopyEmail()
   const links = [
-    { label: 'Email', value: profile.email, href: `mailto:${profile.email}` },
     { label: 'GitHub', value: 'github.com/tanmay-005', href: profile.github },
     { label: 'LinkedIn', value: 'LinkedIn', href: profile.linkedin },
     { label: 'LeetCode', value: 'LeetCode', href: profile.leetcode },
@@ -459,20 +486,44 @@ export function Contact() {
             Have a role, a project or just a question? Email is the fastest way to reach me. I usually reply within a
             day.
           </p>
-          <a
-            href={`mailto:${profile.email}`}
-            className="mt-8 inline-flex items-center gap-3 border border-white/30 px-6 py-3 backdrop-blur-sm bg-white/5 hover:bg-white/10 transition-colors"
+          <button
+            onClick={copy}
+            aria-live="polite"
+            className={`mt-8 inline-flex items-center gap-3 border px-6 py-3 backdrop-blur-sm transition-colors ${
+              copied ? 'border-white bg-white text-black' : 'border-white/30 bg-white/5 hover:bg-white/10'
+            }`}
           >
-            <span className="text-sm tracking-wider">SAY HELLO</span> <ArrowUpRight size={16} />
-          </a>
+            <span className="text-sm tracking-wider">{copied ? 'EMAIL COPIED' : 'SAY HELLO'}</span>
+            {copied ? <Check size={16} /> : <Copy size={16} />}
+          </button>
+          <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-xs tracking-wider text-white/50">
+            <span>{profile.email}</span>
+            <a href={GMAIL_COMPOSE} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">
+              OPEN IN GMAIL <ArrowUpRight size={12} />
+            </a>
+            <a href={`mailto:${profile.email}`} className="hover:text-white transition-colors inline-flex items-center gap-1">
+              OPEN MAIL APP <Mail size={12} />
+            </a>
+          </div>
         </Reveal>
         <Reveal delay={100}>
           <ul className="divide-y divide-white/10 border-y border-white/10">
+            <li>
+              <button
+                onClick={copy}
+                className="w-full py-5 flex items-center justify-between gap-4 hover:opacity-70 transition-opacity"
+              >
+                <span className="font-pixel text-white/50 text-lg uppercase tracking-widest">Email</span>
+                <span className="flex items-center gap-2 text-sm md:text-lg text-right break-all">
+                  {copied ? 'Copied!' : profile.email} {copied ? <Check size={16} /> : <Copy size={16} />}
+                </span>
+              </button>
+            </li>
             {links.map((l) => (
               <li key={l.label}>
                 <a
                   href={l.href}
-                  target={l.href.startsWith('mailto:') ? undefined : '_blank'}
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="py-5 flex items-center justify-between gap-4 hover:opacity-70 transition-opacity"
                 >
