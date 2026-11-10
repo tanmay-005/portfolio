@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #000;
+}
+
+.font-pixel {
+  font-family: 'basis33', monospace;
+}
+
+/* Hero portrait: monochrome, faded into the black background, slow drift */
+.hero-portrait {
+  filter: grayscale(1) contrast(1.2) brightness(0.78);
+  -webkit-mask-image: radial-gradient(ellipse 50% 55% at 50% 48%, #000 45%, transparent 100%);
+  mask-image: radial-gradient(ellipse 50% 55% at 50% 48%, #000 45%, transparent 100%);
+  animation: hero-drift 18s ease-in-out infinite alternate;
+  transform-origin: 50% 40%;
+}
+
+@keyframes hero-drift {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06) translateY(-1%);
+  }
+}
+
+/* faint scanlines to echo the pixel typography */
+.hero-scanlines {
+  background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0.22) 3px);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-portrait {
+    animation: none;
+  }
+}
