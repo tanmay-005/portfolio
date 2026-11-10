@@ -1,4 +1,4 @@
-# Tanmay Rana — Portfolio
+# Tanmay Rana | Portfolio
 
 React + TypeScript + Tailwind CSS v4 + Vite. Full-screen hero, then scrolling sections (About, Experience, Projects, Skills, Certificates, Resume, Talk). The hamburger menu jumps to any section.
 

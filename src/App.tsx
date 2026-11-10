@@ -25,7 +25,7 @@ const NAV = [
   { label: 'TALK', id: 'talk' },
 ]
 
-// [label, detail] — detail is hidden on small screens
+// [label, detail]: detail is hidden on small screens
 const FOCUS: [string, string][] = [
   ['Software Engineering', '(DSA, OOP)'],
   ['Backend & APIs', '(Flask, Django, REST)'],
@@ -143,7 +143,7 @@ export default function App() {
               <p className="font-pixel mt-1 text-xs text-white/60 leading-relaxed">
                 Software engineer &amp; AI/ML
                 <br />
-                builder - B.Tech CSE at
+                builder. B.Tech CSE at
                 <br />
                 Manipal University Jaipur,
                 <br />
@@ -161,7 +161,7 @@ export default function App() {
             <div>
               <div className="text-base tracking-widest text-white/50 uppercase mb-3 font-pixel">What I Do</div>
               <p className="text-sm text-white/90 leading-relaxed max-w-[240px]">
-                I design and ship end-to-end software — from clean backends and APIs to ML models and data pipelines
+                I design and ship end-to-end software, from clean backends and APIs to ML models and data pipelines
                 that hold up at scale
               </p>
             </div>
@@ -225,7 +225,7 @@ export default function App() {
 
             <div className="mt-4 sm:mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-4 pt-4">
               <p className="text-xs text-white/60">
-                Open to SDE, ML &amp; data roles — internships and full-time.{' '}
+                Open to SDE, ML &amp; data roles, internships and full-time.{' '}
                 <a href="#talk" onClick={go('talk')} className="text-red-500 hover:text-red-400 transition-colors">
                   Get in touch
                 </a>

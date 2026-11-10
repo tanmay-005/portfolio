@@ -180,7 +180,7 @@ export function Projects() {
         index="03"
         a="SELECTED"
         b="PROJECTS"
-        aside="Three builds that cover the full stack — machine learning, distributed data and a shipped web product."
+        aside="Three builds that cover the full stack: machine learning, distributed data and a shipped web product."
       />
       <div className="space-y-24 md:space-y-32">
         {projects.map((p, i) => (
@@ -431,7 +431,7 @@ export function Resume() {
           rel="noopener noreferrer"
           className="block mx-auto max-w-4xl bg-white shadow-[0_0_80px_rgba(255,255,255,0.06)] hover:opacity-95 transition-opacity"
         >
-          <img src={resumeImg} alt="Tanmay Rana — Resume" loading="lazy" className="w-full" />
+          <img src={resumeImg} alt="Tanmay Rana's resume" loading="lazy" className="w-full" />
         </a>
       </Reveal>
     </Section>
@@ -453,7 +453,7 @@ export function Contact() {
       <div className="grid gap-12 lg:grid-cols-2">
         <Reveal>
           <p className="text-2xl md:text-4xl leading-tight">
-            Open to SDE, ML and data roles — 6–12 month internships and full-time.
+            Open to SDE, ML and data roles, both 6 to 12 month internships and full-time.
           </p>
           <p className="mt-6 text-base text-white/60 max-w-lg">
             Have a role, a project or just a question? Email is the fastest way to reach me. I usually reply within a

@@ -1,4 +1,4 @@
-// All portfolio content lives here — edit this file to update the site.
+// All portfolio content lives here. Edit this file to update the site.
 
 export const profile = {
   firstName: 'TANMAY',
@@ -19,8 +19,8 @@ export const about = {
     'I’m Tanmay, a Computer Science & Engineering student at Manipal University Jaipur (AI & ML specialization, class of 2027) who enjoys building things end to end.',
   paragraphs: [
     'My work sits where software engineering meets machine learning. I like owning the whole path: designing the backend and APIs, shaping the data pipeline, training the model, packaging it in Docker, and making sure the final product is fast and reliable enough for people to actually use.',
-    'I care about fundamentals — data structures and algorithms, object-oriented design, databases, operating systems and networks — because they are what keep software correct when it grows. Outside the classroom I have competed in the Amazon ML Challenge, run distributed pipelines on Hadoop and Spark, shipped full-stack web apps with Flask and Django, and earned Cisco CCNA and NPTEL certifications along the way.',
-    'I’m looking for software engineering, ML or data roles — a 6–12 month internship or full-time — where I can ship real products alongside a strong team and keep learning fast.',
+    'I care about fundamentals like data structures and algorithms, object-oriented design, databases, operating systems and networks, because they are what keep software correct when it grows. Outside the classroom I have competed in the Amazon ML Challenge, run distributed pipelines on Hadoop and Spark, shipped full-stack web apps with Flask and Django, and earned Cisco CCNA and NPTEL certifications along the way.',
+    'I’m looking for software engineering, ML or data roles, either a 6 to 12 month internship or full-time, where I can ship real products alongside a strong team and keep learning fast.',
   ],
   pillars: [
     {
@@ -53,7 +53,7 @@ export const education = [
     school: 'Manipal University Jaipur',
     detail: 'B.Tech in Computer Science & Engineering (AI & ML Specialization)',
     meta: '7.71 CGPA',
-    years: '2023 – 2027',
+    years: '2023 to 2027',
   },
   {
     school: 'Stepping Stones Sr. Secondary School, Chandigarh',
@@ -71,10 +71,10 @@ export const education = [
 
 export const experience = [
   {
-    role: 'In-House Intern — Project: Yatra-Go',
+    role: 'In-House Intern, Project: Yatra-Go',
     org: 'Department of AI & ML, School of CSE, Manipal University Jaipur',
-    period: 'Jun – Jul 2026 · 6 weeks',
-    text: 'Designed and built Yatra-Go, a travel recommendation system for India, from data pipeline to web app — the project described below.',
+    period: 'Jun to Jul 2026 · 6 weeks',
+    text: 'Designed and built Yatra-Go, a travel recommendation system for India, from data pipeline to web app. You can read more about it in the projects below.',
     certificate: 'internship-muj',
   },
 ]
@@ -117,7 +117,7 @@ export const projects: Project[] = [
     tags: ['Python', 'LightGBM', 'Fuzzy matching', 'ML at scale'],
     repo: 'https://github.com/tanmay-005/amazon-ml-entity-resolution',
     problem:
-      'The same business shows up differently across three data sources — typos, abbreviations, missing fields and names written in nine different Indian scripts. Comparing every record with every other record is impossible at this scale.',
+      'The same business shows up differently across three data sources, with typos, abbreviations, missing fields and names written in nine different Indian scripts. Comparing every record with every other record is impossible at this scale.',
     built: [
       'A blocking stage with an inverted index and fuzzy re-ranking that shortlists just 12 likely matches per record instead of millions.',
       'Rule-based transliteration that brings 9 Indian scripts into one comparable form.',
@@ -140,7 +140,7 @@ export const projects: Project[] = [
     tags: ['Hadoop', 'Spark', 'Hive', 'Cassandra', 'MongoDB', 'Docker'],
     repo: 'https://github.com/tanmay-005/wiki-attention-radar',
     problem:
-      'Wikipedia publishes hourly page views in every language — 57 million rows a day across the 14 languages I tracked. Real spikes in attention are buried in noise and scattered across many related pages.',
+      'Wikipedia publishes hourly page views in every language. Across the 14 languages I tracked, that is 57 million rows a day. Real spikes in attention are buried in noise and scattered across many related pages.',
     built: [
       'A Hadoop and Spark cluster in Docker that scans the hourly dumps, detects sudden spikes and groups related pages into more than 14,000 news stories.',
       'Rankings worldwide, per country and per Indian state, with the biggest stories linked to Wikipedia’s own news pages.',
@@ -148,7 +148,7 @@ export const projects: Project[] = [
     ],
     takeaway: {
       label: 'What I found',
-      text: 'Indian stories ranked far higher for Indian readers than they did worldwide — a regional view surfaces what a global one hides. On the engineering side, Spark beat MapReduce by 2.3× on the same job.',
+      text: 'Indian stories ranked far higher for Indian readers than they did worldwide, so a regional view surfaces what a global one hides. On the engineering side, Spark beat MapReduce by 2.3× on the same job.',
     },
     highlights: [
       { value: '57M', label: 'rows processed per day' },
@@ -165,8 +165,8 @@ export const projects: Project[] = [
     problem:
       'Most travel apps depend on reviews and user history, so new users and lesser-known towns get nothing useful, and popular spots crowd out everything else.',
     built: [
-      'A Flask web app with an interactive Leaflet map that turns any Indian destination into ranked Top Spots, Hidden Gems and Things to Do — with no place repeated across lists.',
-      'A scoring engine that rates each place on fame, map detail and distance using only open OpenStreetMap data — no reviews needed.',
+      'A Flask web app with an interactive Leaflet map that turns any Indian destination into ranked Top Spots, Hidden Gems and Things to Do, with no place repeated across lists.',
+      'A scoring engine that rates each place on fame, map detail and distance using only open OpenStreetMap data, with no reviews needed.',
       'A resumable data pipeline that cleans and de-duplicates raw map data into 6,624 places across 98 travel hubs, and fetches live data only when a town has fewer than 5 results.',
     ],
     takeaway: {
@@ -195,7 +195,7 @@ export type Certificate = {
 
 export const certificates: Certificate[] = [
   {
-    title: 'In-House Internship — Yatra Go Travel Recommendation System',
+    title: 'In-House Internship: Yatra Go Travel Recommendation System',
     issuer: 'Manipal University Jaipur',
     date: 'Jul 2026',
     category: 'Internship',
@@ -204,7 +204,7 @@ export const certificates: Certificate[] = [
   {
     title: 'Deep Learning (12-week course, 70%)',
     issuer: 'NPTEL · IIT Ropar',
-    date: 'Jan – Apr 2026',
+    date: 'Jan to Apr 2026',
     category: 'AI & Data',
     file: 'nptel-deep-learning',
   },
@@ -238,7 +238,7 @@ export const certificates: Certificate[] = [
   {
     title: 'Programming, Data Structures and Algorithms using Python',
     issuer: 'NPTEL · IIT Madras',
-    date: 'Jul – Sep 2024',
+    date: 'Jul to Sep 2024',
     category: 'Programming',
     file: 'nptel-dsa-python',
   },
