@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Play, Menu, X } from 'lucide-react'
-import { certificates, profile, type Certificate } from './data'
+import { certificates, profile, projects, type Certificate } from './data'
 import { About, CertLightbox, Certificates, Contact, Experience, Projects, Resume, Skills } from './Sections'
 import portrait from './assets/portrait.jpg'
 
@@ -231,7 +231,7 @@ export default function App() {
                 </a>
               </p>
               <p className="text-xs text-white/60 sm:text-right">
-                3 featured projects &bull; 1 internship &bull; {certificates.length} certifications
+                {projects.length} featured projects &bull; 1 internship &bull; {certificates.length} certifications
               </p>
             </div>
           </div>

@@ -6,8 +6,8 @@ export const profile = {
   email: 'tanmayrana2005@gmail.com',
   github: 'https://github.com/tanmay-005',
   // Paste your profile URLs here; empty links are hidden.
-  linkedin: 'https://leetcode.com/u/Tanmay_2903/',
-  leetcode: 'https://www.linkedin.com/in/tanmay-rana-13a7b4249/',
+  linkedin: 'https://www.linkedin.com/in/tanmay-rana-13a7b4249/',
+  leetcode: 'https://leetcode.com/u/Tanmay_2903/',
   resume: '/Tanmay_Rana_Resume.pdf',
   // Optional: put a video of yourself at public/hero.mp4 and set this to '/hero.mp4'
   // to replace the portrait photo in the hero with a looping video.
@@ -19,7 +19,7 @@ export const about = {
     'I’m Tanmay, a Computer Science & Engineering student at Manipal University Jaipur (AI & ML specialization, class of 2027) who enjoys building things end to end.',
   paragraphs: [
     'My work sits where software engineering meets machine learning. I like owning the whole path: designing the backend and APIs, shaping the data pipeline, training the model, packaging it in Docker, and making sure the final product is fast and reliable enough for people to actually use.',
-    'I care about fundamentals like data structures and algorithms, object-oriented design, databases, operating systems and networks, because they are what keep software correct when it grows. Outside the classroom I have competed in the Amazon ML Challenge, run distributed pipelines on Hadoop and Spark, shipped full-stack web apps with Flask and Django, and earned Cisco CCNA and NPTEL certifications along the way.',
+    'I care about fundamentals like data structures and algorithms, object-oriented design, databases, operating systems and networks, because they are what keep software correct when it grows. Outside the classroom I have competed in the Amazon ML Challenge, run distributed pipelines on Hadoop and Spark, shipped full-stack web apps with Flask and Django, and completed Cisco CCNA courses and NPTEL certifications along the way.',
     'I’m looking for software engineering, ML or data roles, either a 6 to 12 month internship or full-time, where I can ship real products alongside a strong team and keep learning fast.',
   ],
   pillars: [
@@ -52,7 +52,7 @@ export const education = [
   {
     school: 'Manipal University Jaipur',
     detail: 'B.Tech in Computer Science & Engineering (AI & ML Specialization)',
-    meta: '7.71 CGPA',
+    meta: '7.72 CGPA',
     years: '2023 to 2027',
   },
   {
@@ -111,6 +111,30 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: 'DocTalkie',
+    subtitle: 'RAG-based document Q&A application',
+    hook: 'Somewhere in a 90-page report is the one number you need. Just ask, and see exactly where the answer came from.',
+    tags: ['Python', 'FastAPI', 'Qdrant', 'Gemini', 'SQLite', 'RAG'],
+    repo: 'https://github.com/tanmay-005/pdf-reader-ai-summarizer-voice',
+    problem:
+      'A simple document chatbot only sees a few matching snippets, so it miscounts tables, misses exact terms and can make up an answer when the file does not contain one.',
+    built: [
+      'A full-stack RAG app written from scratch, without LangChain, that answers questions across 11 file types, including scanned PDFs, and cites its sources.',
+      'Semantic and keyword search combined with a cross-encoder that reranks 30 candidates down to the best 4, raising retrieval on long documents from 76% to 86%.',
+      'A router that sends counting and comparison questions to LLM-generated, read-only SQL, raising table accuracy from 65% to 95%.',
+      'Streaming answers, Google sign-in, private workspaces and caching that cuts a repeated question from 7.8 s to 0.02 s.',
+    ],
+    takeaway: {
+      label: 'Security challenge',
+      text: 'A document can hide instructions meant to hijack the AI. Without protection, 6 of 14 test attacks worked. With the guardrails I added, all 14 were blocked.',
+    },
+    highlights: [
+      { value: '93%', label: 'answer accuracy on a 60-question test' },
+      { value: '86%', label: 'retrieval on long documents, up from 76%' },
+      { value: '11', label: 'file types supported' },
+    ],
+  },
+  {
     title: 'Business Entity Resolution',
     subtitle: 'Amazon ML Challenge 2026 · Team entry',
     hook: 'Is “Sharma Traders, Jaipur” the same business as “SHARMA TRADING CO.”? Now answer that for millions of records.',
@@ -153,7 +177,7 @@ export const projects: Project[] = [
     highlights: [
       { value: '57M', label: 'rows processed per day' },
       { value: '2.3×', label: 'Spark speed-up over MapReduce' },
-      { value: '<12 ms', label: 'per dashboard query' },
+      { value: '<12 ms', label: 'median dashboard query' },
     ],
   },
   {

@@ -180,7 +180,7 @@ export function Projects() {
         index="03"
         a="SELECTED"
         b="PROJECTS"
-        aside="Three builds that cover the full stack: machine learning, distributed data and a shipped web product."
+        aside="Four builds that cover the full stack: generative AI, machine learning, distributed data and a travel web app."
       />
       <div className="space-y-24 md:space-y-32">
         {projects.map((p, i) => (
