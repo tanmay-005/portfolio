@@ -480,7 +480,7 @@ export function Contact() {
       <div className="grid gap-12 lg:grid-cols-2">
         <Reveal>
           <p className="text-2xl md:text-4xl leading-tight">
-            Open to SDE, ML and data roles, both 6 to 12 month internships and full-time.
+            Open to SDE, ML and data roles, both 6-month internships and full-time.
           </p>
           <p className="mt-6 text-base text-white/60 max-w-lg">
             Have a role, a project or just a question? Email is the fastest way to reach me. I usually reply within a

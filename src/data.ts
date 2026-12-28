@@ -20,7 +20,7 @@ export const about = {
   paragraphs: [
     'My work sits where software engineering meets machine learning. I like owning the whole path: designing the backend and APIs, shaping the data pipeline, training the model, packaging it in Docker, and making sure the final product is fast and reliable enough for people to actually use.',
     'I care about fundamentals like data structures and algorithms, object-oriented design, databases, operating systems and networks, because they are what keep software correct when it grows. Outside the classroom I have competed in the Amazon ML Challenge, run distributed pipelines on Hadoop and Spark, shipped full-stack web apps with Flask and Django, and completed Cisco CCNA courses and NPTEL certifications along the way.',
-    'I’m looking for software engineering, ML or data roles, either a 6 to 12 month internship or full-time, where I can ship real products alongside a strong team and keep learning fast.',
+    'I’m looking for software engineering, ML or data roles, either a 6-month internship or full-time, where I can ship real products alongside a strong team and keep learning fast.',
   ],
   pillars: [
     {
@@ -85,16 +85,20 @@ export const skills: { group: string; items: string[] }[] = [
     group: 'Software Engineering',
     items: ['Data Structures & Algorithms', 'OOP', 'DBMS', 'Operating Systems', 'Computer Networks', 'Testing (pytest)'],
   },
-  { group: 'Backend & Web', items: ['Flask', 'Django', 'REST APIs', 'Leaflet', 'HTML/CSS/JS'] },
+  {
+    group: 'Generative AI',
+    items: ['LLM Application Development', 'RAG', 'Semantic Search', 'Gemini API', 'Hugging Face Transformers'],
+  },
+  { group: 'Backend & Web', items: ['FastAPI', 'Flask','Django', 'REST APIs', 'Leaflet', 'HTML/CSS/JS'] },
   {
     group: 'Machine Learning & Deep Learning',
     items: ['Neural Networks', 'PyTorch', 'TensorFlow', 'Scikit-learn', 'LightGBM', 'NumPy', 'Pandas'],
   },
   {
     group: 'Big Data & Databases',
-    items: ['Hadoop (HDFS, MapReduce, YARN)', 'Apache Spark (PySpark)', 'Hive', 'Cassandra', 'MongoDB', 'MySQL', 'SQLite'],
+    items: ['Hadoop (HDFS, MapReduce, YARN)', 'Apache Spark (PySpark)', 'Hive', 'Cassandra', 'MongoDB', 'MySQL', 'SQLite', 'Qdrant (vector database)'],
   },
-  { group: 'Tools & DevOps', items: ['Git', 'GitHub', 'Docker', 'Linux', 'MLOps'] },
+  { group: 'Tools & DevOps', items: ['Git', 'GitHub', 'GitHub Actions', 'Docker', 'Linux', 'MLOps'] },
 ]
 
 export type Project = {
