@@ -74,7 +74,7 @@ export const experience = [
     role: 'In-House Intern, Project: Yatra-Go',
     org: 'Department of AI & ML, School of CSE, Manipal University Jaipur',
     period: 'Jun to Jul 2026 · 6 weeks',
-    text: 'Designed and built Yatra-Go, a travel recommendation system for India, from data pipeline to web app. You can read more about it in the projects below.',
+    text: 'Built the data pipeline and ranking for Yatra-Go, a travel discovery app for India. You can read more about it in the projects below.',
     certificate: 'internship-muj',
   },
 ]
@@ -199,7 +199,7 @@ export const projects: Project[] = [
     ],
     takeaway: {
       label: 'Result',
-      text: 'In a 3-city test, 73% of its Hidden Gems were absent from guidebooks (vs 57% of its Top Spots), and each destination loads in about 12 ms. Built during my in-house internship.',
+      text: 'In a 3-city test, 73% of its Hidden Gems were absent from guidebooks (vs 57% of its Top Spots), and each destination loads in about 12 ms. I built its data pipeline and ranking during my in-house internship.',
     },
     highlights: [
       { value: '73%', label: 'hidden gems guidebooks miss' },
